@@ -1,2 +1,55 @@
-Install Ubuntu 12.04 LTS (http://www.ubuntu.com/download/server). Note, Amazon has an EC2 instance for 12.04.
+# Installation
 
+1.  Install Ubuntu 12.04 LTS
+
+    [http://www.ubuntu.com/download/server](http://www.ubuntu.com/download/server)). 
+
+    **Note: Amazon has an EC2 instance for 12.04.**
+
+1.  Update system
+
+    `apt-get update`
+   
+1.  Install NumPy, matplotlib, and SciPy
+
+    `apt-get install python-numpy`
+   
+    `apt-get install python-matplotlib`
+   
+    `apt-get install python-scipy`
+
+1.  We need Mercurial and pip to get the latest py-fcm
+
+   `apt-get install mercurial`
+
+   `apt-get install python-pip`
+
+1.  Install py-fcm from the Mercurial repository.
+
+    `pip install -e hg+https://code.google.com/p/py-fcm/#egg=fcm`
+
+1.  Use pip to install Django so we get version 1.4. (You'll get v1.3 using apt-get)
+
+    `pip install django`
+
+1.  Install Apache
+
+    `apt-get install apache2`
+
+1.  Install git to get ReFlow
+
+    `apt-get install git`
+
+1.  Clone ReFlow
+
+    `git clone
+
+### Optional, but recommended
+
+*   Install iPython
+
+    `apt-get install ipython`
+
+*   Install sqlite3 for easier development
+
+    `apt-get install sqlite3`
