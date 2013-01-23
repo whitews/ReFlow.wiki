@@ -5,7 +5,7 @@
 1.  Update system
 
     `apt-get update`
-   
+
 1.  Install NumPy, matplotlib, and SciPy
 
     `apt-get install python-numpy`
