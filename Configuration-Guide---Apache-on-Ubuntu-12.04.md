@@ -38,9 +38,9 @@
 
     `apt-get install git`
 
-1.  Clone ReFlow
+1.  Clone ReFlow (for now, just put this somewhere like your home directory, we'll move it later)
 
-    `git clone
+    `git clone https://github.com/whitews/ReFlow.git`
 
 ### Optional, but recommended
 
@@ -48,6 +48,9 @@
 
     `apt-get install ipython`
 
-*   Install sqlite3 for easier development
+*   Install sqlite3 (more convenient for development)
 
     `apt-get install sqlite3`
+
+# Configuration
+
