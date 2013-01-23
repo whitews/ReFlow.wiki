@@ -4,9 +4,9 @@ Instructions for installing dependencies and configuring apache for the ReFlow D
 
 1.  Install Ubuntu 12.04 LTS ([http://www.ubuntu.com/download/server](http://www.ubuntu.com/download/server)). **Note: Amazon has an EC2 instance for 12.04.**
 
-1.  Update system
+1.  Update system packages
 
-    `apt-get update`
+    `apt-get upgrade`
 
 1.  Install NumPy, matplotlib, and SciPy
 
