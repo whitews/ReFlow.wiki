@@ -8,6 +8,12 @@ Instructions for installing dependencies and configuring apache for the ReFlow D
 
     `apt-get upgrade`
 
+1.  Install Apache and mod-wsgi
+
+    `apt-get install apache2`
+
+    `apt-get install libapache2-mod-wsgi`
+
 1.  Install NumPy, matplotlib, and SciPy
 
     `apt-get install python-numpy`
@@ -24,17 +30,17 @@ Instructions for installing dependencies and configuring apache for the ReFlow D
 
 1.  Install py-fcm from the Mercurial repository. **Note: Do not pip install fcm. You will get errors due to the missing logicle.h file.**
 
-    `pip install -e hg+https://code.google.com/p/py-fcm/#egg=fcm`
+    `pip install hg+https://code.google.com/p/py-fcm/#egg=fcm`
 
 1.  Use pip to install Django so we get version 1.4. (You'll get v1.3 using apt-get)
 
     `pip install django`
 
-1.  Install Apache and mod-wsgi
+1. Install Django app dependencies
 
-    `apt-get install apache2`
+    `pip install django-extensions`
 
-    `apt-get install libapache2-mod-wsgi`
+    `pip install django-tastypie`
 
 1.  Install git to get ReFlow
 
@@ -55,4 +61,3 @@ Instructions for installing dependencies and configuring apache for the ReFlow D
     `apt-get install sqlite3`
 
 # Configuration
-
