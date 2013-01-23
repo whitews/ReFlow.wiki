@@ -22,7 +22,7 @@ Instructions for installing dependencies and configuring apache for the ReFlow D
 
    `apt-get install python-pip`
 
-1.  Install py-fcm from the Mercurial repository.
+1.  Install py-fcm from the Mercurial repository. **Note: Do not pip install fcm. You will get errors due to the missing logicle.h file.**
 
     `pip install -e hg+https://code.google.com/p/py-fcm/#egg=fcm`
 
@@ -46,7 +46,7 @@ Instructions for installing dependencies and configuring apache for the ReFlow D
 
 ### Optional, but recommended
 
-*   Install iPython
+*   Install iPython (always nice to have)
 
     `apt-get install ipython`
 
