@@ -32,9 +32,11 @@
 
     `pip install django`
 
-1.  Install Apache
+1.  Install Apache and mod-wsgi
 
     `apt-get install apache2`
+
+    `apt-get install libapache2-mod-wsgi`
 
 1.  Install git to get ReFlow
 
