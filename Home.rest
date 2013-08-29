@@ -1,6 +1,8 @@
-h1. TODO
+TODO
+====
 
-h2. Revamp the concept of a panel
+Revamp the concept of a panel
+-----------------------------
 
 Currently, the Panel model is tied to a Site, and is used for mapping a specific combination of FCS file channel names (via PnN field) to a ReFlow Parameter, i.e. cataloguing the Sample. However, this is not an intuitive or natural way to model the practical use of the the panel concept used in Flow Cytometry. 
 
