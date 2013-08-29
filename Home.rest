@@ -50,3 +50,15 @@ In a flow project, a panel would be designed to include a specific subset of par
   * add FK to project panel,
   * require the minimal subset of the project panel
   * site panel name is required and unique
+
+Process Manager app
+-------------------
+
+WIP...will update after the project panel's are working
+
+Other
+-----
+
+* Change sample list web view to use an AJAX query like the sample set creation form
+
+  * remove the sample list web views under the Site and Subject
