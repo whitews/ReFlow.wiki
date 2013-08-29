@@ -26,7 +26,7 @@ In a flow project, a panel would be designed to include a specific subset of par
   * field: parameter (FK to Parameter)
   * field: value_type (optional FK to ParameterValueType)
     
-    if not specified don't restrict SitePanel value_type field
+        if not specified don't restrict SitePanel value_type field
 
 * new Staining table
   
@@ -38,9 +38,9 @@ In a flow project, a panel would be designed to include a specific subset of par
   * move to Project level, i.e. add Project FK field
   * affects Sample model:
     
-    replace SampleGroup FK field with new Stimulation FK field
+        replace SampleGroup FK field with new Stimulation FK field
     
-    keep Stimulation field optional???
+        keep Stimulation field optional???
 
 * current Panel
   
