@@ -34,11 +34,11 @@ In a flow project, a panel would be designed to include a specific subset of par
 
         keep Stimulation field optional???
 * current Panel
-  * rename to SitePanel or something
+  * ~~rename to SitePanel or something~~
   * ~~add FCS optional text field (PnS), and use to match samples~~
-  * add FK to project panel,
+  * ~~add FK to project panel~~
   * require the minimal subset of the project panel
-  * site panel name is required and unique
+  * ~~site panel name is required and unique~~
 
 ## Process Manager app
 
