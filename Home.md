@@ -16,7 +16,7 @@ In a flow project, a panel would be designed to include a specific subset of par
   * implement restrictions for when a parent panel is required (FMO, Isotype Control)
   * create a FK in Sample linking the FCS file to a specific ProjectPanel
     
-    Requires updating all existing Sample instance with a FK to ProjectPanel
+        Requires updating all existing Sample instance with a FK to ProjectPanel
   
   * if any Sample exists with a FK to ProjectPanel, the ProjectPanel cannot be modified
 
