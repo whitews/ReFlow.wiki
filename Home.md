@@ -1,8 +1,6 @@
-TODO
-====
+# TODO
 
-Revamp the concept of a panel
------------------------------
+## Revamp the concept of a panel
 
 Currently, the Panel model is tied to a Site, and is used for mapping a specific combination of FCS file channel names (via PnN field) to a ReFlow Parameter, i.e. cataloguing the Sample. However, this is not an intuitive or natural way to model the practical use of the the panel concept used in Flow Cytometry. 
 
@@ -51,13 +49,11 @@ In a flow project, a panel would be designed to include a specific subset of par
   * require the minimal subset of the project panel
   * site panel name is required and unique
 
-Process Manager app
--------------------
+## Process Manager app
 
 WIP...will update after the project panel's are working
 
-Other
------
+## Other
 
 * Change sample list web view to use an AJAX query like the sample set creation form
 
