@@ -15,8 +15,8 @@ In a flow project, a panel would be designed to include a specific subset of par
   * create a self-referential FK field for parent panel (like FMO -> FullStain)
   * implement restrictions for when a parent panel is required (FMO, Isotype Control)
   * create a FK in Sample linking the FCS file to a specific ProjectPanel
-  
-    * requires updating all existing Sample instance with a FK to ProjectPanel
+    
+    Requires updating all existing Sample instance with a FK to ProjectPanel
   
   * if any Sample exists with a FK to ProjectPanel, the ProjectPanel cannot be modified
 
@@ -26,7 +26,7 @@ In a flow project, a panel would be designed to include a specific subset of par
   * field: parameter (FK to Parameter)
   * field: value_type (optional FK to ParameterValueType)
     
-    * if not specified don't restrict SitePanel value_type field
+    if not specified don't restrict SitePanel value_type field
 
 * new Staining table
   
@@ -36,10 +36,11 @@ In a flow project, a panel would be designed to include a specific subset of par
   
   * rename to Stimulation (south can't auto-rename models)
   * move to Project level, i.e. add Project FK field
-  * affects Sample model
+  * affects Sample model:
     
-    * replace SampleGroup FK field with new Stimulation FK field
-    * keep Stimulation field optional???
+    replace SampleGroup FK field with new Stimulation FK field
+    
+    keep Stimulation field optional???
 
 * current Panel
   
