@@ -1,6 +1,6 @@
 ### Merge develop -> master
 
-* CHORE: update ReFlowRESTClient
+* CHORE: ~~update ReFlowRESTClient~~ **done**
 * CHORE: update ReFlowWorker
     * switch analysis to arcsinh from logicle
 * CHORE: ProjectPanel -> PanelTemplate refactoring/migration
