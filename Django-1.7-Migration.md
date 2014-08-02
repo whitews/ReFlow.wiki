@@ -14,3 +14,11 @@
 
     `python manage.py makemigrations repository`
 
+1. Apply migration:
+
+    `python manage.py migrate`
+
+1. Checkout revision after renaming model (tagged: refactor-project-panel-01-rename-model) 
+
+    `git checkout refactor-project-panel-01-rename-model`
+
