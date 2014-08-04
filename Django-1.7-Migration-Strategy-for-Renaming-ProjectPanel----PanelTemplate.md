@@ -14,7 +14,7 @@
 
     `python manage.py makemigrations repository`
 
-1. Apply migration:
+1. Apply all initial migrations:
 
     `python manage.py migrate`
 
@@ -31,7 +31,19 @@
 >         migrations.RenameModel('ProjectPanel', 'PanelTemplate')
 >     ]
 
-1. Apply the migration.
+1. Apply the migration for the repository app.
 
-    `python manage.py migrate`
+    `python manage.py migrate repository`
 
+1. Checkout revision after renaming ProjectPanel related fields (tagged: refactor-project-panel-02-rename-project-panel-fields) 
+
+    `git checkout refactor-project-panel-01-rename-project-panel-fields`
+
+1. Create another empty migration and add the `RenameField` operations for both ProjectPanelParameter and SitePanel.
+
+    `python manage.py makemigrations --empty repository`
+
+>     operations = [
+>         migrations.RenameField('ProjectPanelParameter', 'project_panel', 'panel_template'),
+>         migrations.RenameField('SitePanel', 'project_panel', 'panel_template')
+>     ]
