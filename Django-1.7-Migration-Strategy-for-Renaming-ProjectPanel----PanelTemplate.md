@@ -22,3 +22,16 @@
 
     `git checkout refactor-project-panel-01-rename-model`
 
+1. Create empty migration and add the `RenameModel` operation:
+
+    `python manage.py makemigrations --empty repository`
+
+
+>     operations = [
+>         migrations.RenameModel('ProjectPanel', 'PanelTemplate')
+>     ]
+
+1. Apply the migration.
+
+    `python manage.py migrate`
+
