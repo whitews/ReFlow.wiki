@@ -9,33 +9,43 @@
 
 ### 1.0 Release
 
-**Target: August 22nd, 2014**
+**Target: January 9th, 2015**
 
+* BUGFIX: Fix re-direction after logout and better handling of session timeout
+* BUGFIX: If sample is mis-categorized, there is no way to delete the site panel (auto-delete?)
+* CHORE: Improve setup/deployment of JS files...concat/minify (Grunt?)
+* CHORE: Migrate reflowService calls from controllers to ModelService
+* CHORE: Deleting samples should delete the related files on filesystem
+* ENHANCEMENT: Table sorting for all views with tables
 * FEATURE: ~~Process Request output visualization~~  **done**
-* FEATURE: Export clean FCS files (per file)
+* FEATURE: Visualize samples (Sample Detail?)
+* FEATURE: On-line compensation (what role do comp beads play here?)
+* FEATURE: Allow users to change password
+* FEATURE: Create mechanism for adding new users
 
 ### 1.1 Release
 
-**Target: September 5th, 2014**
+**Target: February 20th, 2014**
 
 * CHORE: implement dependency checking for managing project dependency versions/updates (gemnasium?)
 * CHORE: start TDD and create coverage timeline
 * ENHANCEMENT: Add multi-deletion for samples and bead samples
+* FEATURE: Export clean FCS files (per file)
 
 ### 1.2 Release
 
 **Target: Sept 19th, 2014**
 
+* CHORE: 20% test coverage
 * ENHANCEMENT: bulk clean FCS export
 
 ### 2.0 Milestones
 
 **Target: Summer 2015**
 
-* CHORE: 100% test coverage
+* CHORE: 90% test coverage
 * FEATURE: User notifications / inbox / messaging system
 * FEATURE: Inline editing ???
-* FEATURE: Online compensation
 * FEATURE: Online gating
 * FEATURE: Animated gating sequence / strategy
 * FEATURE: Automatically create gating strategy from clustering results
