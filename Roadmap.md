@@ -3,15 +3,15 @@
 **Target: August 8th, 2014**
 
 * CHORE: ~~update ReFlowRESTClient~~ **done**
-* CHORE: update ReFlowWorker
-    * switch analysis to arcsinh from logicle
-* CHORE: ProjectPanel -> PanelTemplate refactoring/migration
+* CHORE: ~~update ReFlowWorker~~
+    * ~~switch analysis to arcsinh from logicle~~ **done**
+* CHORE: ~~ProjectPanel -> PanelTemplate refactoring/migration~~ **done**
 
 ### 1.0 Release
 
 **Target: August 22nd, 2014**
 
-* FEATURE: Process Request output visualization
+* FEATURE: ~~Process Request output visualization~~  **done**
 * FEATURE: Export clean FCS files (per file)
 
 ### 1.1 Release
