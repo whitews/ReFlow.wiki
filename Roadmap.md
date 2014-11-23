@@ -30,11 +30,12 @@
 * CHORE: implement dependency checking for managing project dependency versions/updates (gemnasium?)
 * CHORE: start TDD and create coverage timeline
 * ENHANCEMENT: Add multi-deletion for samples and bead samples
+* ENHANCEMENT: Better dashboard page (synopsis of project updates since last login?)
 * FEATURE: Export clean FCS files (per file)
 
 ### 1.2 Release
 
-**Target: Sept 19th, 2014**
+**Target: April 2015**
 
 * CHORE: 20% test coverage
 * ENHANCEMENT: bulk clean FCS export
