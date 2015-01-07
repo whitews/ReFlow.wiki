@@ -11,10 +11,10 @@
 
 **Target: January 9th, 2015**
 
-* BUGFIX: Fix re-direction after logout and better handling of session timeout
-* BUGFIX: If sample is mis-categorized, there is no way to delete the site panel (auto-delete?)
+* BUGFIX: ~~Fix re-direction after logout and better handling of session timeout~~ **done**
+* BUGFIX: ~~If sample is mis-categorized, there is no way to delete the site panel (auto-delete?)~~ **done**
 * CHORE: Improve setup/deployment of JS files...concat/minify (Grunt?)
-* CHORE: Migrate reflowService calls from controllers to ModelService
+* CHORE: ~~Migrate reflowService calls from controllers to ModelService~~ **done**
 * CHORE: Deleting samples should delete the related files on filesystem
 * ENHANCEMENT: Table sorting for all views with tables
 * FEATURE: ~~Process Request output visualization~~  **done**
