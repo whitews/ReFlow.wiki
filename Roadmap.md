@@ -16,7 +16,7 @@
 * CHORE: Improve setup/deployment of JS files...concat/minify (Grunt?)
 * CHORE: ~~Migrate reflowService calls from controllers to ModelService~~ **done**
 * CHORE: Deleting samples should delete the related files on filesystem
-* ENHANCEMENT: ~~Table sorting for all views with tables ~~ **done**
+* ENHANCEMENT: ~~Table sorting for all views with tables~~ **done**
 * FEATURE: ~~Process Request output visualization~~  **done**
 * FEATURE: Visualize samples (Sample Detail?)
 * FEATURE: On-line compensation (what role do comp beads play here?)
