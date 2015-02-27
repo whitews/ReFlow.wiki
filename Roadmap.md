@@ -20,8 +20,8 @@
 * FEATURE: ~~Process Request output visualization~~  **done**
 * FEATURE: Visualize samples (Sample Detail?)
 * FEATURE: On-line compensation (what role do comp beads play here?)
-* FEATURE: Allow users to change password
-* FEATURE: Create mechanism for adding new users
+* FEATURE: ~~Allow users to change password~~  **done**
+* FEATURE: ~~Create mechanism for adding new users~~  **done**
 
 ### 1.1 Release
 
