@@ -20,6 +20,7 @@ Changes since Oct 2014
 * continuation of ModelService conversion
 * interface for managing Workers
 * FCS upload optimizations: don't attempt upload of already uploaded files
+* update ReFlow REST client to retrieve sample cluster data & example for getting PR results as CSV
  
 ### Jan 2015
 
@@ -35,6 +36,61 @@ Changes since Oct 2014
 ### Feb 2015
 
 * remove deprecated angular dependency ui-select2, use ui-select instead
-* continue implemented labeling of clusters
+* continue implementing labeling of clusters
+* major overhaul to panel design: no more parent templates, moving to "tag" based panel variants creating a panel "family" and greatly simplifying panel creation and validation
+* convert Marker and Fluoro models from global to project-level
+* Update ReFlowWorker to allow analysis of single samples
 
+### April 2015
+
+* Read compensation from drag & drop FCS files or from TSV text (like before)
+* better "auto" matching of sample annotation when uploading new FCS files
+* start overhaul of Process Request output & begin development of 2-stage processing
+* update REST client to remove ProcessRequestOutput calls & update SampleCluster POST
+* started updating ReFlowWorker to allow 2-stage clustering
+
+### May 2015
+
+* Continued development of 2-stage processing, now saving pis, mus, & sigmas of parent stage for any 2nd stage clustering requests
+* Update Process Request visualization for new ProcessRequest models and 2-stage processing input form
+* Tweaking default process request input parameters & user interface (don't allow selection of time and null parameters)
+* Allow creation of compensation model instances from already uploaded FCS samples from their $SPILL or $SPILLOVER metadata values
+* update REST client to support SampleClusterComponent API
+* finished major re-organization of ReFlowWorker code to allow 2-stage clustering
+
+### June 2015
+
+* Improved panel template & sample annotation validation, as well as some UI improvements
+* Removed old, unused compensation bead functionality
+* Color-coded labels for Process Request status & better display of PR status messages
+* Started work on downloading "clean" FCS files
+* Allow user to specify random seed and subsample count for 2nd stage requests
+* Improve exception handling in REST client & support reporting of PR errors
+* Update ReFlowWorker to allow using multiple GPUs on 1 machine to handle multiple ProcessRequest jobs in parallel
+* major overhaul for logging in ReFlowWorker
+
+### Aug 2015
+
+* ReFlowWorker: filter out negative scatter values prior to sub-sampling
+
+### Sept 2015
+
+* changed default PR input values (again)
+* better display of Process Request cluster table (now scroll-able)
+* Implemented detail view of Process Requests results for all samples in tabular format, capable of being easily filtered and exported as CSV file
+* major dependency upgrade to Django REST Framework 3
+* dependency upgrade of AngularJS to 1.2.28
+* began investigating excessive memory use for FCS file uploads
+* removed Cytometer model
+
+### Oct 2015
+
+* After some significant profiling, finally get FCS samples to download faster
+* Improvements to the usability of the FCS upload file queue, auto-populating some Sample model fields from FCS file name & changing "magic" checkbox that initializes sample parameter modal to a button
+* Began updating documentation
+* REST client: remove cytometer API functions, support API for download sample cluster events
+
+### Nov 2015
+
+* Continued rewriting documentation, including auditing requirements and verifying the ReFlow Worker setup
 
