@@ -1,4 +1,10 @@
-Changes since Oct 2014
+### Dec 2012
+
+* 1st commit!
+* ReFlow started as a typically Django 1.4 project
+* ReFlow logo designed and created
+
+
 
 ### Oct 2014
 
