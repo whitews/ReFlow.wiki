@@ -1,10 +1,20 @@
+### Nov 2012
+
+* Initial discussion of creating some kind of software, enabling automated analysis of flow cytometry data
+* Would like to build off of prior clustering work
+* Clustering code requires GPU/CUDA so a desktop stand-alone app is ruled out, as most users wouldn't have the hardware required, and if they did, wouldn't have the knowledge for setting up a Linux based CUDA workstation
+* Also, FCS data is labelled inconsistently, so having all the raw FCS files sent to us is a problem...we don't know what is acquired in each channel
+* What if we create a centralized web-based tool for transferring FCS data to us, while allowing the uploader to correctly identify the channels acquired in the FCS files? Then, we could have multiple remote "worker" machines grab the data and analyze it, uploading the results back to the central server. This way, we could decouple the analysis from the server allowing for scalability, and at the same time using web standards to avoid software installs on the machines of end users.
+
 ### Dec 2012
 
 * 1st commit!
 * ReFlow started as a typical Django 1.4 project
-* ReFlow logo designed and created
+* ReFlow logo designed and created...gotta have a logo
 
+### Jan 2013
 
+* Early on we realized a REST API would be 
 
 ### Oct 2014
 
