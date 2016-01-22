@@ -14,7 +14,45 @@
 
 ### Jan 2013
 
-* Early on we realized a REST API would be 
+* Early on we realized a REST API would be helpful for any worker code we may create, so we started with Tastypie, a REST API library for Django
+
+### Feb 2013
+
+### Mar 2013
+
+### Apr 2013
+
+### Jun 2013
+
+### Jul 2013
+
+### Aug 2013
+
+### Sep 2013
+
+### Oct 2013
+
+### Nov 2013
+
+### Dec 2013
+
+### Jan 2014
+
+### Feb 2014
+
+### Mar 2014
+
+### Apr 2014
+
+### May 2014
+
+### Jun 2014
+
+### Jul 2014
+
+### Aug 2014
+
+### Sep 2014
 
 ### Oct 2014
 
