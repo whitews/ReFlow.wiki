@@ -21,6 +21,10 @@
 
 ### Feb 2013
 
+* Tastypie was becoming difficult to use for complex filtering, especially in many-to-many relationships. Started looking into alternative REST API apps for Django, settled on Django REST Framework...still using it now (2016)
+* Started ReFlow REST Client repository, began using httplib and urllib. The 1st version was really just intended for helping to POST multiple FCS files to ReFlow easier, as this was becoming an obvious bottleneck
+
+
 ### Mar 2013
 
 ### Apr 2013
