@@ -23,9 +23,28 @@
 
 * Tastypie was becoming difficult to use for complex filtering, especially in many-to-many relationships. Started looking into alternative REST API apps for Django, settled on Django REST Framework...still using it now (2016)
 * Started ReFlow REST Client repository, began using httplib and urllib. The 1st version was really just intended for helping to POST multiple FCS files to ReFlow easier, as this was becoming an obvious bottleneck
-
+* Implemented Token Authentication for the REST API, more secure than Basic Auth
+* Refactoring of Site/Subject/Project relationships as subject may not be required, Sample no belongs to a Site rather than a Subject...caused a lot of modifications to existing code
+* Began seeing issues with using Django's FileField performance, perhaps there weren't a lot of people using Django for large file management and retrieval
 
 ### Mar 2013
+
+* Continued trouble-shooting of file upload "temp" file issue for files over 2.5MB...most of this stemmed from trying to save a NumPy array of the FCS events for faster access.
+* Eventually abandoned saving NumPy array, as FCS file I/O speed was improved so we can just read the event data on the fly...plus the data had to be compensated anyway...decided to let the server store things and do it well.
+* Started using REST Framework docs app to auto-document the REST API
+* Re-worked panel builder to build a panel based on a sample file, which simplified the panel building process
+    
+  * don't have to specify a site, the sample is already associated with a site
+  
+  * panel name will automatically be the sample's original file name, can modify if you want
+  
+  * we know how many panel parameter maps we need b/c it's the number of sample parameter maps
+  
+  * pre-fill the fcs text for all the panel parameters, so don't have to type it
+
+* But, the panel builder was beginning to push the limits of Django's inlineformset_factory, lots of JavaScript & DOM manipulation
+
+* Started auditing for DB optimization for retrieving numerous nested relations
 
 ### Apr 2013
 
