@@ -15,6 +15,9 @@
 ### Jan 2013
 
 * Early on we realized a REST API would be helpful for any worker code we may create, so we started with Tastypie, a REST API library for Django
+* 1st realization of the complexity of the "panel" tried switching to AJAX table-based creation from the single parameter modal
+* Implemented basic scatterplot matrix in D3, began to see the limitations of web applications as the first plot had to be limited to only 1000 events for decent performance
+* 1st Ubuntu setup guide documentation
 
 ### Feb 2013
 
