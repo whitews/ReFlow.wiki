@@ -109,18 +109,22 @@
 * Added pre-treatment and storage fields to Sample model
 * re-factored Antibody model to Marker
 * Added 'Null' parameter type choice to "ignore" some FCS parameters (this ends up being a trickier issue later as some "null" parameters may contribute to spillover and so we need to know what they are for applying compensation)
+* Initial fork of fcm library IO functions into FlowIO
 
 ### Dec 2013
 
 * Enabled editing of compensation matrices
 * Improvements to REST API filters & adding some new endpoints
 * Reworked PR models
+* Work begins on ReFlowWorker code, where the real processing will happen
 
 ### Jan 2014
 
 * Video demo of ReFlow: https://vimeo.com/84548862
 * Added ProcessRequestOutput model for storing processing results
 * Began looking into asinh for transform
+* Initial fork of fcm library stats functions into FlowStats
+* Modify ReFlowWorker to use new FlowStats package, 1st working pipeline achieved
 
 ### Feb 2014
 
@@ -133,6 +137,7 @@
 ### Mar 2014
 
 * First real testing of the automated analysis pipeline begins (by Cliburn and myself)
+* Bugfixes and updates to make ReFlowWorker more robust
 * 1st test phase with CIP labs finished, drafted and sent our summary which concluded that with the recent advancements in web standards (HTML5) that we would try a new web-app approach to uploading files and get away from the clunky upload GUI that required logging in from 2 applications to upload files.
 * Created multi-file upload AngularJS app...lots of playing around to figure out the best way to use Angular
 * Wrote FCS file parser in JavaScript to use in the FCS upload web-app
@@ -146,7 +151,7 @@
 * Finished converting process request form to angular
 * Lots of updates to the REST API to make it more "complete" in terms of GET/POST/PUT in prep for coming angularization
 * Needed client-side validation for site panel creation for a better user experience even if it does duplicate server side Python functionality as client-side JavaScript
-* Finally replaces fcm in ReFlow with flowio
+* Finally replaces fcm in ReFlow with FlowIO
 * Created new models and separate angular upload app for Bead Samples
 * Update to angular 1.2.16
 * Separated worker code from ReFlowRESTClient repo to create a new ReFlowWorker git repository
@@ -192,6 +197,8 @@
   * Features: heat map, color coded clusters, cluster toggling, etc.
 * Updated dependency: d3 (3.4.13)
 * Update to Django 1.7 (no more South migrations!)
+* FlowIO updates to create FCS files from scratch, allows creation of test FCS data files
+* Add asinh transform to FlowUtils
 
 ### Nov 2014
 
@@ -250,6 +257,7 @@
 * Removed old, unused compensation bead functionality
 * Color-coded labels for Process Request status & better display of PR status messages
 * Started work on downloading "clean" FCS files
+* updates to FlowIO to allow saving modified "clean" FCS files
 * Allow user to specify random seed and subsample count for 2nd stage requests
 * Improve exception handling in REST client & support reporting of PR errors
 * Update ReFlowWorker to allow using multiple GPUs on 1 machine to handle multiple ProcessRequest jobs in parallel
@@ -258,8 +266,8 @@
 ### Aug 2015
 
 * ReFlowWorker: filter out negative scatter values prior to sub-sampling
-
-### Sept 2015
+* ReFlowWorker: fix non-reproducible sub-sampling if PRs have different numbers of samples
+* ReFlowWorker: don't error out if enriched subsample count is less than subsample specified by PR
 
 * changed default PR input values (again)
 * better display of Process Request cluster table (now scroll-able)
@@ -268,6 +276,7 @@
 * dependency upgrade of AngularJS to 1.2.28
 * began investigating excessive memory use for FCS file uploads
 * removed Cytometer model
+* update FlowStats to be less aggresive at merging components by default
 
 ### Oct 2015
 
@@ -278,5 +287,6 @@
 
 ### Nov 2015
 
+* Update to FlowStats to handle very large FCS data sets by chunking the classification step
 * Continued rewriting documentation, including auditing requirements and verifying the ReFlow Worker setup
 
