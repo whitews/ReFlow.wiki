@@ -139,10 +139,24 @@
 * Update to Bootstrap 3
 * March 2014 is another major turning point in ReFlow development, from here a major overhaul will occur in migrating the entire site to a single page web application and abandoning any use of Django views or templates. The REST API is critical in allowing this to move forward.
 * Started converting process request to angular
+* Started test phase 2 with CIP labs, this time using the new web-based upload app
 
 ### Apr 2014
 
+* Finished converting process request form to angular
+* Lots of updates to the REST API to make it more "complete" in terms of GET/POST/PUT in prep for coming angularization
+* Needed client-side validation for site panel creation for a better user experience even if it does duplicate server side Python functionality as client-side JavaScript
+* Finally replaces fcm in ReFlow with flowio
+* Created new models and separate angular upload app for Bead Samples
+* Update to angular 1.2.16
+* Separated worker code from ReFlowRESTClient repo to create a new ReFlowWorker git repository
+* Test phase 3 started for CIP labs, testing the creation of site panels
+
 ### May 2014
+
+* Converted panel template create to an Angular app
+* Lots of changes/additions to panel template validation rules
+* 
 
 ### Jun 2014
 
