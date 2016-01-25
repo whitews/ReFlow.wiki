@@ -124,13 +124,21 @@
 
 ### Feb 2014
 
-* Began designing multi-phase testing with CIP labs.
+* Began designing multi-phase testing with CIP labs, with the 1st phase testing the sample upload
 * Re-worked samples view with dynamic filtering
 * Lots of bug-fixes in prep for user testing
 * Lots of documentation written in prep for user testing
-* At the end of Feb, began looking into AngularJS to address shortcomings with Django templates for a more feature-rich, complex and dynamic web application.
+* At the end of Feb, began looking into AngularJS to address shortcomings with Django templates for a more feature-rich, complex and dynamic web application. Even before the 1st test phase for uploading FCS files, began looking at Angular possibly replacing the Python/Tk upload GUI.
 
 ### Mar 2014
+
+* First real testing of the automated analysis pipeline begins (by Cliburn and myself)
+* 1st test phase with CIP labs finished, drafted and sent our summary which concluded that with the recent advancements in web standards (HTML5) that we would try a new web-app approach to uploading files and get away from the clunky upload GUI that required logging in from 2 applications to upload files.
+* Created multi-file upload AngularJS app...lots of playing around to figure out the best way to use Angular
+* Wrote FCS file parser in JavaScript to use in the FCS upload web-app
+* Update to Bootstrap 3
+* March 2014 is another major turning point in ReFlow development, from here a major overhaul will occur in migrating the entire site to a single page web application and abandoning any use of Django views or templates. The REST API is critical in allowing this to move forward.
+* Started converting process request to angular
 
 ### Apr 2014
 
