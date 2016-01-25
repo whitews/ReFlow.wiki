@@ -112,7 +112,13 @@
 
 ### Dec 2013
 
+* Enabled editing of compensation matrices
+* Improvements to REST API filters & adding some new endpoints
+* Reworked PR models
+
 ### Jan 2014
+
+* Video demo of ReFlow: https://vimeo.com/84548862
 
 ### Feb 2014
 
