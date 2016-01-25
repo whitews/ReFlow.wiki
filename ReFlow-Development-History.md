@@ -183,6 +183,8 @@
 ### Sep 2014
 
 * Continued work on the ReFlow manuscript
+* Update ReFlow documentation
+* Started changes in prep for Django 1.7
 
 ### Oct 2014
 
