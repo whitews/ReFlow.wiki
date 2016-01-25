@@ -48,6 +48,11 @@
 
 ### Apr 2013
 
+* Added object-level user permissions for project/site using django-guardian
+* Modify REST API to use new permissions system
+
+### May 2013
+
 ### Jun 2013
 
 ### Jul 2013
