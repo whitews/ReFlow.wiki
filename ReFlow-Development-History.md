@@ -53,7 +53,15 @@
 
 ### May 2013
 
+* Added capability for admins to create & modify Markers (was called Antibody back then) and Fluorochromes
+* Added dedicated page for viewing a specific list of samples for a single site (later removed)
+* Added new REST API to retrieve "uncategorized" samples. I believe at this time we allowed uploading of samples without annotating them first. The annotation step was done after the upload. 
+* Added new models for Specimen, SubjectGroup & SampleGroup. SampleGroup was removed some time later.
+
 ### Jun 2013
+
+* Implemented REST API for Specimen model
+* 
 
 ### Jul 2013
 
