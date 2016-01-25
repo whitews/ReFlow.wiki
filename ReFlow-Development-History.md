@@ -95,9 +95,20 @@
 * Added 'exclude' boolean field to Sample model for flagging some samples to not be processed
 * Added capability to edit SitePanels
 * Added "auto-population" of Site panel parameters based on FCS parameter text fields
-
+* Merged 'process_manager' app into main repository app
+* Added API to retrieve samples with primary key as the file name (used mostly for Worker caching)
+* Created dedicated 'subsample' field to store the sub-sampled events chosen during initial upload...to avoid duplicating the sub-sampling step for multiple PRs on the same sample
+* Work on compensation validation moved comps under site panel to avoid duplicates for each Sample (although at this point the Sample could still "override" the site panel's comp)
+* Complete re-write of ReFlow upload client GUI for the 2-step categorization and upload process
+* Essentially, what we referred to as ReFlow 2.0 is ready for testing
 
 ### Nov 2013
+
+* Improved auto-population of site panel parameters
+* After the panel re-modeling, it was requested that ReFlow handle sample 'batches' so a new Cytometer model was created as well as an acquisition date field to both Sample and Compensation
+* Added pre-treatment and storage fields to Sample model
+* re-factored Antibody model to Marker
+* Added 'Null' parameter type choice to "ignore" some FCS parameters (this ends up being a trickier issue later as some "null" parameters may contribute to spillover and so we need to know what they are for applying compensation)
 
 ### Dec 2013
 
