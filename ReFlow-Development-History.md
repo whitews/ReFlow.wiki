@@ -269,6 +269,8 @@
 * ReFlowWorker: fix non-reproducible sub-sampling if PRs have different numbers of samples
 * ReFlowWorker: don't error out if enriched subsample count is less than subsample specified by PR
 
+### Sep 2015
+
 * changed default PR input values (again)
 * better display of Process Request cluster table (now scroll-able)
 * Implemented detail view of Process Requests results for all samples in tabular format, capable of being easily filtered and exported as CSV file
