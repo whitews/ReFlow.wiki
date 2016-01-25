@@ -155,16 +155,34 @@
 ### May 2014
 
 * Converted panel template create to an Angular app
-* Lots of changes/additions to panel template validation rules
-* 
+* Lots of changes/additions to panel template validation rules in prep for next test phase
+* Started investigating mode detection in compensation bead files to potentially create an automated compensation routine
+* Began evaluating the NVIDIA Jetson TK1 kit for use a ReFlow Worker
+* Test phase 4 started for CIP labs, testing the creation of panel templates
 
 ### Jun 2014
 
+* Held a ReFlow teleconference with all CIP test groups
+* More work on comp beads for auto-comp...this ended up not working out as the comp bead data wasn't as "clean" as I thought it would be...the "signal" channel wasn't always the one with highest values
+* Started work on angularizing the entire ReFlow site under one giant single page web application...really large undertaking that involves porting all Python-based Django view code to JavaScript in AngularJS, as well as the Django template code to Angular markup.
+* Updated to angular 1.2.17
+* Added capability to add existing users to projects and better manage user permissions
+
 ### Jul 2014
+
+* Finished angularization
+* Replaced glyphicions with font-awesome for site-wide icons
+* Convert breadcrumb navigation using URLS to angular-breadcrumb to use angular routes
+* Finally added delete functionality to nearly all models...a bit tricky because of hierarchy to notify user of everything that would be deleted
 
 ### Aug 2014
 
+* Officially renamed any use of the term ProjectPanel to PanelTemplate
+* I believe we began drafting the ReFlow manuscript around this time
+
 ### Sep 2014
+
+* Continued work on the ReFlow manuscript
 
 ### Oct 2014
 
