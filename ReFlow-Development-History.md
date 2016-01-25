@@ -119,8 +119,16 @@
 ### Jan 2014
 
 * Video demo of ReFlow: https://vimeo.com/84548862
+* Added ProcessRequestOutput model for storing processing results
+* Began looking into asinh for transform
 
 ### Feb 2014
+
+* Began designing multi-phase testing with CIP labs.
+* Re-worked samples view with dynamic filtering
+* Lots of bug-fixes in prep for user testing
+* Lots of documentation written in prep for user testing
+* At the end of Feb, began looking into AngularJS to address shortcomings with Django templates for a more feature-rich, complex and dynamic web application.
 
 ### Mar 2014
 
