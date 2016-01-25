@@ -83,12 +83,19 @@
 
 * After the testing by Cecile/Karo & other CIP labs, there was a lot of discussion regarding the concept of a "panel" in ReFlow and in flow cytometry in general. Cecile remarked that a panel for CIP proficiency should have flexibility for some parameters...the concept of the 2-tiered panel design arose from these discussions.
 * Massive overhaul to the panel design to incorporate a project panel that serves as a master template for specific site panel implementations.  The site panel would be required to match all the parameters specified in the project panel, but there would be some flexibility for site panels to deviate if the project panel allowed.
-* Started adding jQuery table sorting to some HTML tables
-* Moved Stimulation model from global to project-specific
+* The 2-tier approach will also address the 2 step upload / annotation, but requires a SitePanel be present prior to uploading samples.
 * Creating the new SitePanel became quite cumbersome, so added FCS file upload to server to read the FCS parameter names on the fly
 * Started incorporating lots of validation logic to handle panel template requirments as well as different requirements for Full Stain, FMO & Isotype control panel sub-types...things were getting quite complicated at this point.
+* Started adding jQuery table sorting to some HTML tables
+* Moved Stimulation model from global to project-specific
 
 ### Oct 2013
+
+* New model for SampleMetadata
+* Added 'exclude' boolean field to Sample model for flagging some samples to not be processed
+* Added capability to edit SitePanels
+* Added "auto-population" of Site panel parameters based on FCS parameter text fields
+
 
 ### Nov 2013
 
