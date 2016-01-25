@@ -61,13 +61,32 @@
 ### Jun 2013
 
 * Implemented REST API for Specimen model
-* 
+* Upgraded to Django 1.5...lots of related changes
+* Started experimenting with Travis Continuous Integration testing
+* Started the process management data models
 
 ### Jul 2013
 
+* Started implementing process management as a separate Django app 'process_manager'
+* Created the models for the concept of a SampleSet
+* Created Worker model, kind of a special sub-classed Django User
+* The whole ProcessRequest form system started becoming quite complex, so this started down the road of using AJAX calls from the client-side JavaScript to the back-end REST API and avoiding the Django templating system. This was done using jQuery and involved lots of DOM manipulation, which was eventually led to the "web app" approach ReFlow uses today.
+
 ### Aug 2013
 
+* Began work on REST APIs for the ReFlowWorker to poll for and request assignment of "viable" PRs.
+* Created "breadcrumb" navigation links at the top of all pages
+* Lots more work on the ProcessRequest models and request form
+* Had a large test phase for multiple labs in CIP
+
 ### Sep 2013
+
+* After the testing by Cecile/Karo & other CIP labs, there was a lot of discussion regarding the concept of a "panel" in ReFlow and in flow cytometry in general. Cecile remarked that a panel for CIP proficiency should have flexibility for some parameters...the concept of the 2-tiered panel design arose from these discussions.
+* Massive overhaul to the panel design to incorporate a project panel that serves as a master template for specific site panel implementations.  The site panel would be required to match all the parameters specified in the project panel, but there would be some flexibility for site panels to deviate if the project panel allowed.
+* Started adding jQuery table sorting to some HTML tables
+* Moved Stimulation model from global to project-specific
+* Creating the new SitePanel became quite cumbersome, so added FCS file upload to server to read the FCS parameter names on the fly
+* Started incorporating lots of validation logic to handle panel template requirments as well as different requirements for Full Stain, FMO & Isotype control panel sub-types...things were getting quite complicated at this point.
 
 ### Oct 2013
 
